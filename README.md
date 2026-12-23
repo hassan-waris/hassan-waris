@@ -7,11 +7,12 @@
 - **Founder of SimplifiiSolutions Ltd**, which builds iOS and Android apps with around 6,500 users.
 - Based in the **Midlands, UK**, and available for computer vision and perception contracts.
 
-## Featured projects
+## Projects
 
-| Project | What it shows |
-|---|---|
-| [c-inference-engine](https://github.com/hassan-waris/c-inference-engine) | A PyTorch-trained network running in standalone C, with no framework and zero heap allocation |
+| Project | What it shows | Status |
+|---|---|---|
+| [c-inference-engine](https://github.com/hassan-waris/c-inference-engine) | A PyTorch-trained network running in standalone C, with no framework and zero heap allocation | Working and tested. Next: int8 quantisation and SIMD |
+| [pose-violence-detection](https://github.com/hassan-waris/pose-violence-detection) | Flagging aggressive behaviour at venues from body pose alone (YOLO11 pose, Conv1D–GRU) | In progress. Next: multi-person tracking and a real-time demo on edge hardware |
 
 ## Tools I use
 
